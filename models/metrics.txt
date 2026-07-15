@@ -1,0 +1,6 @@
+Test set size: 17730
+Accuracy: 0.9321
+Precision: 0.8755
+Recall: 0.9369
+F1 score: 0.9051
+Confusion matrix: [[10783, 817], [387, 5743]]
